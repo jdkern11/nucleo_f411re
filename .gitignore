@@ -1,0 +1,6 @@
+**/*.swp
+.claude/
+CLAUDE.md
+MEMORY.md
+Modelfile
+Build/
